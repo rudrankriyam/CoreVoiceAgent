@@ -1,5 +1,8 @@
 # CoreVoiceAgent
 
+> [!IMPORTANT]
+> **Archived in December 2026.** This package is no longer maintained. The 0.2.0 release cannot be installed any more, because a package it depends on was renamed. The last commit on `main` builds with Xcode 27.2, so depend on that commit if you need the code.
+
 **A Core AI voice pipeline with a swappable agent brain.**
 
 CoreVoiceAgent is a Core AI-centered voice agent pipeline for Apple platforms:
