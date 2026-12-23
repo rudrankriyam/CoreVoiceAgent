@@ -30,7 +30,7 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/rudrankriyam/FoundationModelsAgent.git",
-      exact: "0.5.0"
+      exact: "0.6.0"
     ),
     .package(
       url: "https://github.com/huggingface/swift-transformers.git",
